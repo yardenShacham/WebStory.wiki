@@ -96,9 +96,10 @@ web story come configurationin object in the settings object.
     pages: [],
     configurationin:{
       renderTimeout:3000, // default 5000  here you can set how much time webStory need to wait to your elements to render
-      isVisableMode:boolean// default true in case ture webStory will hide back option from user in the first page
+      isVisableMode:boolean // default true in case ture webStory will hide back option from user in the first page
                               in case false he will put disabled attribute 
                               (web story is search for this props only you use deafult template)
+      isAutoScrolling:boolean // default true will scroll auto in case the tool tip is out of the screen                          
     }
    });
 ```
